@@ -33,23 +33,40 @@ const baskerville = Libre_Baskerville({
 });
 
 export const metadata: Metadata = {
-  title: "Jaspreet Bhatia (JBSI) — Full-Stack AI Developer & Cloud Engineer",
+  metadataBase: new URL("https://jbsi-netflix-studio.vercel.app"),
+  title: "Jaspreet Bhatia — JBSI.TECHNOLOGIES | Full-Stack AI Developer",
   description:
-    "Portfolio of Jaspreet Bhatia (JBSI) — Building autonomous AI agents, scalable full-stack platforms like Foodzie & Curator AI, and developer CLI tools.",
+    "Cinematic dark-studio portfolio of Jaspreet Bhatia — Full-Stack AI Developer & Cloud Engineer building autonomous AI agents, Curator AI & Foodzie.store.",
   keywords: [
     "Jaspreet Bhatia",
-    "JBSI",
+    "JBSI Technologies",
     "Full-Stack AI Developer",
     "Cloud Engineer",
     "Curator AI",
     "Foodzie",
-    "Next.js Portfolio",
   ],
   openGraph: {
-    title: "Jaspreet Bhatia (JBSI) — Full-Stack AI Developer & Cloud Engineer",
+    title: "JASPREET BHATIA — JBSI.TECHNOLOGIES",
     description:
-      "Autonomous AI agents, full-stack platforms, and cloud infrastructure engineered by Jaspreet Bhatia.",
+      "Full-Stack AI Developer & Cloud Engineer • Autonomous AI agents, Next.js, FastAPI, Linux & Cloud.",
+    url: "https://jbsi-netflix-studio.vercel.app",
+    siteName: "JBSI.TECHNOLOGIES",
     type: "website",
+    images: [
+      {
+        url: "/og-preview.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Jaspreet Bhatia — JBSI.TECHNOLOGIES Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "JASPREET BHATIA — JBSI.TECHNOLOGIES",
+    description:
+      "Full-Stack AI Developer & Cloud Engineer • Autonomous AI agents, Next.js, FastAPI, Linux & Cloud.",
+    images: ["/og-preview.jpg"],
   },
 };
 
