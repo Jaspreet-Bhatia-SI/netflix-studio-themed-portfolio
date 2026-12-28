@@ -164,7 +164,7 @@ export default function NetflixHero() {
       {/* Main Content */}
       <div
         ref={contentRef}
-        className="relative z-20 mx-auto flex h-full w-full max-w-7xl flex-col justify-between px-6 pb-12 pt-24 md:px-12"
+        className="relative z-20 mx-auto flex h-full w-full max-w-[1380px] flex-col justify-between px-6 pb-14 pt-28 md:px-14"
       >
         {/* Top Cinematic Badge */}
         <div className="hero-anim-item flex w-full items-center justify-between pr-20 sm:pr-28">
@@ -187,9 +187,9 @@ export default function NetflixHero() {
         </div>
 
         {/* Main Stage */}
-        <div className="my-auto grid grid-cols-1 items-center gap-8 py-6 lg:grid-cols-12">
+        <div className="my-auto grid grid-cols-1 items-center gap-10 py-10 lg:grid-cols-12 lg:gap-12">
           {/* Left Side */}
-          <div className="flex flex-col items-start space-y-5 text-left lg:col-span-5">
+          <div className="flex flex-col items-start space-y-6 text-left lg:col-span-5">
             <div className="hero-anim-item flex items-center gap-3">
               <span className="animate-pulse rounded bg-red-600 px-2.5 py-0.5 text-xs font-black tracking-widest text-white shadow-[0_0_20px_rgba(229,9,20,0.8)]">
                 TOP 1%
@@ -199,9 +199,9 @@ export default function NetflixHero() {
               </span>
             </div>
 
-            <h1 className="hero-anim-item text-4xl font-black leading-[0.95] tracking-tighter text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] sm:text-5xl md:text-7xl">
-              JASPREET <br />
-              <span className="block break-words text-2xl sm:text-4xl md:text-5xl bg-gradient-to-r from-red-500 via-rose-600 to-red-700 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(220,38,38,0.5)]">
+            <h1 className="hero-anim-item text-4xl font-black leading-[1.02] tracking-tighter text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] sm:text-5xl md:text-6xl">
+              JASPREET
+              <span className="mt-2 block break-words text-xl sm:text-3xl md:text-[2.25rem] bg-gradient-to-r from-red-500 via-rose-600 to-red-700 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(220,38,38,0.5)]">
                 JBSI.TECHNOLOGIES
               </span>
             </h1>
@@ -298,7 +298,7 @@ export default function NetflixHero() {
       </div>
 
       {/* Netflix Navbar */}
-      <header className="pointer-events-auto absolute left-0 top-0 z-50 mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-6 pr-24 md:px-12 md:pr-32">
+      <header className="pointer-events-auto absolute inset-x-0 top-0 z-50 mx-auto flex w-full max-w-[1380px] items-center justify-between px-6 py-7 pr-24 md:px-14 md:pr-32">
         <div className="flex items-center gap-2 text-2xl font-black tracking-tighter text-red-600 drop-shadow-[0_2px_15px_rgba(229,9,20,0.9)]">
           JBSI
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-white" />

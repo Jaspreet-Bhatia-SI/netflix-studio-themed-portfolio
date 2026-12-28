@@ -1,7 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import NetflixPreloader from "./NetflixPreloader";
+import { AnimatePresence } from "framer-motion";
+import NetflixOpeningSequence from "./NetflixOpeningSequence";
 import NetflixCustomCursor from "./NetflixCustomCursor";
 import NetflixHero from "./NetflixHero";
 import NetflixAbout from "./NetflixAbout";
@@ -12,11 +13,15 @@ import NetflixContact from "./NetflixContact";
 import NetflixFooter from "./NetflixFooter";
 
 export default function NetflixPortfolio() {
-  const [loading, setLoading] = useState(true);
+  const [introOpen, setIntroOpen] = useState(true);
 
   return (
     <main className="relative min-h-screen bg-[#050505] text-white selection:bg-red-600 selection:text-white md:cursor-none">
-      {loading && <NetflixPreloader onComplete={() => setLoading(false)} />}
+      <AnimatePresence>
+        {introOpen && (
+          <NetflixOpeningSequence onDone={() => setIntroOpen(false)} />
+        )}
+      </AnimatePresence>
       <NetflixCustomCursor />
       <NetflixHero />
       <NetflixAbout />
