@@ -88,7 +88,7 @@ export default function NetflixAbout() {
           {/* Card 1 */}
           <div
             ref={addToRefs}
-            className="group relative flex flex-col justify-between overflow-hidden rounded-[2.5rem] border border-white/10 bg-[#141414]/90 p-8 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-7 md:p-12"
+            className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-[#141414]/90 p-6 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-7 md:rounded-[2.5rem] md:p-12"
           >
             <div
               className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
@@ -135,7 +135,7 @@ export default function NetflixAbout() {
           {/* Card 2 */}
           <div
             ref={addToRefs}
-            className="group relative flex flex-col justify-between overflow-hidden rounded-[2.5rem] border border-white/10 bg-[#141414]/90 p-8 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-5 md:p-12"
+            className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-[#141414]/90 p-6 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-5 md:rounded-[2.5rem] md:p-12"
           >
             <div
               className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
@@ -186,7 +186,7 @@ export default function NetflixAbout() {
           {/* Card 3 */}
           <div
             ref={addToRefs}
-            className="group relative flex flex-col items-center justify-between gap-6 overflow-hidden rounded-[2.5rem] border border-white/10 bg-[#141414]/90 p-8 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-12 md:flex-row md:p-12"
+            className="group relative flex flex-col items-center justify-between gap-6 overflow-hidden rounded-3xl border border-white/10 bg-[#141414]/90 p-6 shadow-2xl backdrop-blur-2xl transition-all duration-500 hover:border-red-600/60 md:col-span-12 md:flex-row md:rounded-[2.5rem] md:p-12"
           >
             <div
               className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"

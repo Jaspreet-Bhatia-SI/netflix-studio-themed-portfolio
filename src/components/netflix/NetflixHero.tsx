@@ -199,9 +199,9 @@ export default function NetflixHero() {
               </span>
             </div>
 
-            <h1 className="hero-anim-item text-5xl font-black leading-[0.95] tracking-tighter text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] md:text-7xl">
+            <h1 className="hero-anim-item text-4xl font-black leading-[0.95] tracking-tighter text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] sm:text-5xl md:text-7xl">
               JASPREET <br />
-              <span className="block text-3xl sm:text-4xl md:text-5xl bg-gradient-to-r from-red-500 via-rose-600 to-red-700 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(220,38,38,0.5)]">
+              <span className="block break-words text-2xl sm:text-4xl md:text-5xl bg-gradient-to-r from-red-500 via-rose-600 to-red-700 bg-clip-text text-transparent drop-shadow-[0_0_35px_rgba(220,38,38,0.5)]">
                 JBSI.TECHNOLOGIES
               </span>
             </h1>

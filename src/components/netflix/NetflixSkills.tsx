@@ -230,7 +230,7 @@ export default function NetflixSkills() {
             ref={(el) => {
               cardsRef.current[i] = el;
             }}
-            className="group relative flex h-[460px] w-[82vw] shrink-0 snap-center flex-col justify-between overflow-hidden rounded-[32px] border border-white/15 bg-[#141414]/95 p-8 shadow-[0_30px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl transition-colors duration-500 hover:border-red-600/80 sm:w-[360px] md:absolute md:h-[540px] md:w-[440px] md:p-10"
+            className="group relative flex min-h-[420px] w-[82vw] shrink-0 snap-center flex-col justify-between gap-4 overflow-hidden rounded-[28px] border border-white/15 bg-[#141414]/95 p-6 shadow-[0_30px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl transition-colors duration-500 hover:border-red-600/80 sm:w-[360px] sm:p-8 md:absolute md:h-[540px] md:w-[440px] md:rounded-[32px] md:p-10"
           >
             <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-red-600/10 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 

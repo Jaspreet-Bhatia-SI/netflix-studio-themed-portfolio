@@ -331,9 +331,9 @@ export default function NetflixProjects() {
             ref={(el) => {
               mobileCardsRef.current[i] = el;
             }}
-            className="relative z-10 aspect-[16/11] w-[78vw] shrink-0 snap-center will-change-transform"
+            className="relative z-10 min-h-[245px] w-[78vw] shrink-0 snap-center will-change-transform"
           >
-            <div className="flex h-full w-full flex-col justify-between overflow-hidden rounded-[24px] border border-white/15 bg-[#141414] p-6 shadow-[0_20px_40px_rgba(0,0,0,0.9)]">
+            <div className="flex h-full min-h-[245px] w-full flex-col justify-between gap-3 overflow-hidden rounded-[24px] border border-white/15 bg-[#141414] p-5 shadow-[0_20px_40px_rgba(0,0,0,0.9)]">
               <div className="flex items-center justify-between">
                 <span className="rounded bg-red-600/10 px-2 py-0.5 font-mono text-[10px] font-bold tracking-widest text-red-500">
                   {project.episode}
