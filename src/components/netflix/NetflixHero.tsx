@@ -164,10 +164,10 @@ export default function NetflixHero() {
       {/* Main Content */}
       <div
         ref={contentRef}
-        className="relative z-20 mx-auto flex h-full w-full max-w-[1380px] flex-col justify-between px-6 pb-14 pt-28 md:px-14"
+        className="relative z-20 mx-auto flex h-full w-full max-w-[1380px] flex-col justify-between px-6 pb-14 pt-28 pr-16 md:px-14 md:pr-24"
       >
         {/* Top Cinematic Badge */}
-        <div className="hero-anim-item flex w-full items-center justify-between pr-20 sm:pr-28">
+        <div className="hero-anim-item flex w-full items-center justify-between">
           <div className="inline-flex items-center gap-2.5 rounded border border-red-600/40 bg-black/80 px-4 py-1.5 font-mono text-xs uppercase tracking-widest text-white shadow-2xl backdrop-blur-2xl">
             <span className="h-2 w-2 animate-ping rounded-full bg-red-600" />
             <span className="font-bold tracking-wider text-red-500">
@@ -298,7 +298,7 @@ export default function NetflixHero() {
       </div>
 
       {/* Netflix Navbar */}
-      <header className="pointer-events-auto absolute inset-x-0 top-0 z-50 mx-auto flex w-full max-w-[1380px] items-center justify-between px-6 py-7 pr-24 md:px-14 md:pr-32">
+      <header className="pointer-events-auto absolute inset-x-0 top-0 z-50 mx-auto flex w-full max-w-[1380px] items-center justify-between px-6 py-7 pr-16 md:px-14 md:pr-24">
         <div className="flex items-center gap-2 text-2xl font-black tracking-tighter text-red-600 drop-shadow-[0_2px_15px_rgba(229,9,20,0.9)]">
           JBSI
           <span className="inline-block h-1.5 w-1.5 rounded-full bg-white" />
